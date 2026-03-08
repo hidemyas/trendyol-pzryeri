@@ -1,0 +1,12 @@
+/**
+ * All of the CSS for your admin-specific functionality should be
+ * included in this file.
+ */
+
+.header-right{
+    text-align: right!important;
+}
+
+#offcanvasBottom{
+    z-index: 9999999!important;
+}
